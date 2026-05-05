@@ -1,0 +1,155 @@
+/* MAIN CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADINGS */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* FORM CARD */
+.form-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* INPUTS */
+input,
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* BUTTON */
+button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+button:disabled {
+  background: #9e9e9e;
+  cursor: not-allowed;
+}
+
+/* LOADING */
+.loading {
+  text-align: center;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #555;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* RESULT SECTION */
+.result {
+  margin-top: 20px;
+}
+
+/* Add spacing above Meal Plan heading */
+.result h2 {
+  margin-top: 20px;
+}
+
+/* GRID */
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* CARD */
+.meal-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.meal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* CARD TEXT IMPROVEMENT */
+.meal-card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* META INFO */
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #444;
+}
+
+/* GROCERY LIST */
+.grocery {
+  margin-top: 20px;
+  padding-left: 20px;
+}
+
+.grocery li {
+  margin-bottom: 6px;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+.reset-btn {
+  background: #f44336;
+}
+
+.reset-btn:hover {
+  background: #d32f2f;
+}
+
+.empty {
+  text-align: center;
+  color: #666;
+  margin-top: 20px;
+}

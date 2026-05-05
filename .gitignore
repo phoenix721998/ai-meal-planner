@@ -1,0 +1,33 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+
+# Logs
+*.log
+
+# Visual Studio
+.vs/
+
+# Node
+node_modules/
+dist/
+
+# Angular
+.angular/
+coverage/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API Keys
+appsettings.Development.json
